@@ -25,7 +25,7 @@ header p { color: var(--muted); margin: 0; }
 
 nav { margin: 20px 0 8px; }
 nav a { margin: 0 10px; }
-.langs { font-size: 0.9rem; margin-top: 6px; }
+.langs { font-size: 0.9rem; margin-top: 6px; margin-bottom: 24px; }
 
 a { color: #1f6b2c; }
 
