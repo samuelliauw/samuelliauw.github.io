@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TerminalSim 支援</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header>
+    <h1>TerminalSim 支援</h1>
+    <p>歡迎提出問題、回報錯誤或分享想法。</p>
+    <nav><a href="../../">Home</a><a href="../">Support</a><a href="../../privacy/zh-hant/">Privacy</a></nav>
+    <p class="langs"><a href="../" hreflang="en">English</a> · <a href="../ja/" hreflang="ja">日本語</a> · 繁體中文</p>
+  </header>
+
+  <main>
+    <h2>聯絡我們</h2>
+    <p>請寄信到 <a href="mailto:tr@paragata.com">tr@paragata.com</a>，並附上裝置型號、iOS 版本；回報錯誤時，請一併附上您輸入的指令。我們通常會在幾個工作天內回覆。</p>
+
+    <h2>開始使用</h2>
+
+    <h3>該從哪裡開始？</h3>
+    <p>輸入 <code>help</code> 可以看到依主題分類的所有指令，輸入 <code>cat README.txt</code> 可以看簡短的導覽。想了解某個指令的細節，請輸入 <code>man</code> 加上指令名稱。Shell 的輸出內容是英文。</p>
+
+    <h3>這是真正的 Shell 嗎？能存取 iPhone 裡的檔案嗎？</h3>
+    <p>不是。TerminalSim 是模擬器。所有指令都內建在 App 中，作用在 App 內私有的模擬檔案系統上。它看不到裝置上的其他內容，也不能執行真正的程式或安裝軟體。要匯入或匯出檔案，請使用「設定」›「檔案」。</p>
+
+    <h3>網路指令真的會連網嗎？</h3>
+    <p>會。ping、curl、host、nslookup 和 ifconfig 會使用您真正的網路連線，但只在您執行時連線，而且只連到您輸入的位址。</p>
+
+    <h2>鍵盤與版面</h2>
+
+    <h3>怎麼開啟設定？</h3>
+    <p>長按畫面並選擇「設定…」，或在內建鍵盤或實體鍵盤上按 ⌘,（Command＋逗號）。</p>
+
+    <h3>怎麼使用筆電版面？</h3>
+    <p>在 iPhone Duo 上，把手機打開，螢幕會移到上半部，下半部出現完整鍵盤。在其他裝置上，請到「設定」›「鍵盤」›「筆電版面」並選擇「永遠」。這需要夠寬的螢幕，例如 iPad 或橫向的 iPhone。</p>
+
+    <h3>有哪些快捷鍵？</h3>
+    <p>⌘C 拷貝、⌘V 貼上、⌘A 全選、⌘K 清除畫面、⌘+ / ⌘− / ⌘0 文字大小、⌘T 新增標籤頁、⌘W 關閉標籤頁、⌘⇧[ 和 ⌘⇧] 上一個和下一個標籤頁、⌘1–9 切換到指定標籤頁、⌘N 新增視窗（iPad）、⌘, 設定。Ctrl-C 停止指令，Ctrl-R 搜尋歷史紀錄，Tab 補全名稱。</p>
+
+    <h2>TerminalSim Pro</h2>
+
+    <h3>哪些功能免費？Pro 增加了什麼？</h3>
+    <p>每次全新安裝，前 3 天所有功能全部開放。之後，日常指令、鍵盤、筆電版面和綠色螢光主題依然免費。TerminalSim Pro 是一次買斷，無訂閱、無廣告，增加網路指令、edit 文字編輯器、sh 腳本、sed 和 awk、更多標籤頁和視窗、可調效果的全部主題，以及透過「檔案」App 匯入與匯出。</p>
+
+    <h3>我買了 Pro，但還是顯示鎖定。</h3>
+    <p>在終端機輸入 <code>pro</code>，或開啟「設定」›「TerminalSim Pro」，然後點一下「回復購買項目」。請使用當初購買時的 Apple 帳號。支援家人共享。</p>
+
+    <h3>試用期結束後，我的主題和標籤頁會怎樣？</h3>
+    <p>什麼都不會遺失。您的選擇都會保留，解鎖 Pro 後立即恢復；在那之前，App 會使用免費的主題。</p>
+
+    <h2>您的檔案</h2>
+
+    <h3>怎麼備份檔案？</h3>
+    <p>「設定」›「檔案」›「匯出個人資料夾⋯」會把一份拷貝存到「檔案」App。「匯入檔案⋯」會把「檔案」App 裡的檔案拷貝到 ~/Documents。</p>
+
+    <h3>怎麼重新開始？</h3>
+    <p>用 <code>rm</code> 刪除不需要的檔案，或刪除 App 後重新安裝。刪除 App 會一併刪除其中的檔案，想保留的內容請先匯出。</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Tokiaki Ryo · <a href="../../">Home</a> · <a href="../../privacy/zh-hant/">Privacy</a></p>
+  </footer>
+</body>
+</html>
