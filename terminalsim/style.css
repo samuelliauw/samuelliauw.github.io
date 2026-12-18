@@ -25,6 +25,18 @@ header p { color: var(--muted); margin: 0; }
 
 nav { margin: 20px 0 8px; }
 nav a { margin: 0 10px; }
+.store { margin: 20px 0 4px; }
+.store-button {
+  display: inline-block;
+  background: var(--screen);
+  color: var(--phosphor);
+  text-shadow: 0 0 6px rgba(76, 255, 106, 0.55);
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 10px 22px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+.store-button:hover { filter: brightness(1.15); }
 .langs { font-size: 0.9rem; margin-top: 6px; margin-bottom: 24px; }
 
 a { color: #1f6b2c; }
