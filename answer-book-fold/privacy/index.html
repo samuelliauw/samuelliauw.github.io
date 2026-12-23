@@ -10,7 +10,7 @@
 <main>
 <p class="lang"><strong>English</strong><a href="/answer-book-fold/privacy/ja/" hreflang="ja">日本語</a><a href="/answer-book-fold/privacy/zh-hant/" hreflang="zh-Hant">繁體中文</a></p>
 <h1>Privacy Policy — Duo Answer Book</h1>
-<p class="meta">Effective date: December 23, 2026 (revised for version 1.0.2: ads now come from Unity Ads instead of Google AdMob, with the app's own consent screen in the EEA, UK, and Switzerland)</p>
+<p class="meta">Effective date: December 23, 2026 (revised for version 1.1: favorites; ads and their prompts start after your first answer; renamed consent buttons. Version 1.0.2 moved ads from Google AdMob to Unity Ads)</p>
 <p>Duo Answer Book, called Answer Book Fold in version 1.0 (the “app”), is provided by Tokiaki Ryo, an individual developer operating as a sole proprietor in Japan (“we”, “us”). This policy explains what information the app handles, why, and the choices you have. If the app is later transferred to a company we control, this policy will be updated to name it.</p>
 <h2>1. Summary</h2>
 <ul>
@@ -25,6 +25,7 @@
 <li>the book you chose, your language, and your sound, haptics, and shake settings</li>
 <li>whether you've seen the introduction</li>
 <li>recently shown answer IDs, so answers don't repeat too soon</li>
+<li>the answers you saved as favorites (their IDs), and how many answers you've opened (used to show ads only after your first answer and to decide when to ask for an App Store rating)</li>
 <li>whether you own a purchase that removes ads (a cached copy of what the App Store reports)</li>
 </ul>
 <p>Version 1.0 also keeps a short diagnostic log of app events on the device (for example, when the phone is opened or closed, the hinge angle, and screen touches; the most recent 300 entries). Later versions don't, and delete it when you update.</p>
@@ -40,9 +41,9 @@
 <li>the device's advertising identifier (IDFA), <strong>only if you allow tracking</strong> when iOS asks</li>
 </ul>
 <h3>App Tracking Transparency</h3>
-<p>Before the advertising identifier can be used, the app asks for your permission through Apple's App Tracking Transparency prompt. If you choose “Ask App Not to Track”, you'll still see ads, but they won't be personalized. We tell Unity your choice. You can change it anytime in <strong>Settings › Privacy &amp; Security › Tracking</strong>.</p>
+<p>Before the advertising identifier can be used, the app asks for your permission through Apple's App Tracking Transparency prompt. From version 1.1, it asks after your first answer, and no ads are shown before then. If you choose “Ask App Not to Track”, you'll still see ads, but they won't be personalized. We tell Unity your choice. You can change it anytime in <strong>Settings › Privacy &amp; Security › Tracking</strong>.</p>
 <h3>Consent in the EEA, UK, and Switzerland</h3>
-<p>If you're in the European Economic Area, the United Kingdom, or Switzerland, the app first shows its own consent screen, “Ads and Your Privacy”, and asks whether Unity may use information from your device to personalize and measure ads. The legal basis for personalized ads is your consent (GDPR Article 6(1)(a)). If you choose “Don't Allow”, you'll see non-personalized ads: Unity still receives the technical information it needs to deliver and count those ads and prevent fraud, but doesn't use it to personalize ads, and the app doesn't ask for tracking. Until you answer, the app shows no ads. You can change your choice anytime in the app under <strong>Settings › Privacy Choices</strong>.</p>
+<p>If you're in the European Economic Area, the United Kingdom, or Switzerland, the app first shows (from version 1.1, after your first answer) its own consent screen, “Ads and Your Privacy”, and asks whether Unity may use information from your device to personalize and measure ads. The legal basis for personalized ads is your consent (GDPR Article 6(1)(a)). If you choose “Non-Personalized Ads Only” (“Don't Allow” before version 1.1), you'll see non-personalized ads: Unity still receives the technical information it needs to deliver and count those ads and prevent fraud, but doesn't use it to personalize ads, and the app doesn't ask for tracking. Until you answer, the app shows no ads. You can change your choice anytime in the app under <strong>Settings › Privacy Choices</strong>.</p>
 <p>Unity's use of this information is governed by the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>. You can also tap the data privacy icon on a Unity ad to see or change what Unity holds about you. If you've removed ads, you don't see any.</p>
 <p>Versions 1.0 and 1.0.1 showed ads from Google AdMob instead, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; Google's consent tool was used in the EEA, UK, and Switzerland. Version 1.0.2 no longer contains Google's SDKs.</p>
 <h2>4. Removing ads</h2>
@@ -64,7 +65,7 @@
 <div class="table-wrap">
 <table>
 <tr><th>Module</th><th>Recipient</th><th>Information sent</th><th>Purpose</th><th>Recipient's policy / opt-out</th></tr>
-<tr><td>Unity Ads SDK</td><td>Unity Technologies</td><td>Device and app information, IP address (approximate location), identifiers assigned by Unity, ad interactions and app activity, diagnostic information, advertising identifier (only if tracking is allowed)</td><td>Showing, limiting, and measuring ads; fraud prevention</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Privacy Policy</a>; opt-out: decline tracking in iOS Settings, choose “Don't Allow” under Settings › Privacy Choices in the app (EEA, UK, Switzerland), tap the data privacy icon on the ad, or remove ads (section 4)</td></tr>
+<tr><td>Unity Ads SDK</td><td>Unity Technologies</td><td>Device and app information, IP address (approximate location), identifiers assigned by Unity, ad interactions and app activity, diagnostic information, advertising identifier (only if tracking is allowed)</td><td>Showing, limiting, and measuring ads; fraud prevention</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Privacy Policy</a>; opt-out: decline tracking in iOS Settings, choose “Non-Personalized Ads Only” (“Don't Allow” before version 1.1) under Settings › Privacy Choices in the app (EEA, UK, Switzerland), tap the data privacy icon on the ad, or remove ads (section 4)</td></tr>
 </table>
 </div>
 <h2>8. Children</h2>
